@@ -174,6 +174,10 @@ mysql-svc         ClusterIP      10.102.42.116   <none>        3306/TCP         
 
 Expose URL to access back-app service
 ```
+$kubectl port-forward service/bankapp-service 8080:8080 -n bankapp-namespace
+
+or
+
 $minikube service bankapp-service -n bankapp-namespace --url
 http://127.0.0.1:59824
 ```
