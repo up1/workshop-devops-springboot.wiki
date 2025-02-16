@@ -219,6 +219,9 @@ $kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download
 $kubectl apply -f cert-issuer.yml
 
 # Ingress
+$minikube addons list
+$minikube addons enable ingress
+
 $kubectl apply -f bankapp-ingress.yml
 $kubectl get ingress -n bankapp-namespace              
 NAME                        CLASS    HOSTS              ADDRESS   PORTS     AGE
