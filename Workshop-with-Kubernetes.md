@@ -42,5 +42,25 @@ kube-system   kube-scheduler-minikube            1/1     Running   0          5m
 kube-system   storage-provisioner                1/1     Running   0          5m19s
 ```
 
+## Step 3 : Install bank app with Kubernetes
+* Namespace
+* Config map and secret
+* PV and PVC
+* MySQL
+  * deployment and service
+* Bank app
+  * deployment and service
+
+
+### 3.1 Create namespace
+```
+$cd kubernetes
+$kubectl apply -f bankapp-namespace.yml
+```
+
+```
+$kubectl apply -f configmap.yml
+$kubectl apply -f secret.yml
+```
 
 
