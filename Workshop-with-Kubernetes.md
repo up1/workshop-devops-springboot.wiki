@@ -229,3 +229,18 @@ bankapp-ingress             nginx    bankapp.demo.com             80, 443   8m51
 cm-acme-http-solver-zssnc   <none>   bankapp.demo.com             80        5s
 ```
 
+Access to use via ingress
+```
+$minikube tunnel
+```
+
+Config hostname file
+```
+127.0.0.1       bankapp.demo.com
+```
+
+Access to URL
+* http://bankapp.demo.com:8080/
+
+
+
