@@ -13,6 +13,6 @@ $docker container run -d -p 9000:9000 sonarqube:25.2.0.102705-community
 $docker ps
 ```
 Access to URL
-* http://<ip>:9000
+* http://[server ip]:9000
   * user=admin
   * password=password
