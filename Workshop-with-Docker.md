@@ -29,4 +29,17 @@ List of features
 * Service component testing
 * UI testing
 
+## Step 5 :: Build artifact of app and push to Image registry server
+* Image registry server = [Docker Hub](https://hub.docker.com/)
+```
+$cd banking
+$docker image build -t <image name> .
+```
+
+Push to Image registry server
+```
+$docker login
+$docker image push <image name>
+```
+
 
