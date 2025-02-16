@@ -215,6 +215,8 @@ $kubectl apply -f bankapp-service2.yml
 
 # Install Cert-Manager for SSL/TLS Certificates
 # https://github.com/cert-manager/cert-manager
+# https://cert-manager.io/
+
 $kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.17.1/cert-manager.yaml
 $kubectl apply -f cert-issuer.yml
 
