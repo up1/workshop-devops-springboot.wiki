@@ -98,4 +98,34 @@ NAME        STATUS   VOLUME     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEA
 mysql-pvc   Bound    mysql-pv   10Gi       RWO            standard       <unset>                 43s
 ```
 
+### 3.4 Create Pod, ReplicaSet, Deployment and service for MySQL 
+```
+$kubectl apply -f mysql-deployment.yml
+$kubectl apply -f mysql-service.yml
+```
+
+Check Pods
+```
+$kubectl get pod -n bankapp-namespace
+NAME                     READY   STATUS    RESTARTS   AGE
+mysql-5d5fb88574-2xgn2   0/1     Running   0          54s
+```
+
+Check ReplicaSet
+```
+$kubectl get rs -n bankapp-namespace
+NAME               DESIRED   CURRENT   READY   AGE
+mysql-5d5fb88574   1         1         1       96s
+```
+
+Check Deployment
+```
+$kubectl get deployment -n bankapp-namespace
+NAME    READY   UP-TO-DATE   AVAILABLE   AGE
+mysql   1/1     1            1           119s
+```
+
+### 3.5 Create Pod, ReplicaSet, Deployment and service for Bank app 
+```
+```
 
