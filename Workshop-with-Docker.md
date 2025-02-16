@@ -25,6 +25,7 @@ List of features
 
 ## Step 4 :: Testing
 * Unit testing
+* Service component testing
 * UI testing
 
 
