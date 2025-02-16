@@ -178,3 +178,8 @@ $minikube service bankapp-service -n bankapp-namespace --url
 http://127.0.0.1:59824
 ```
 
+### 3.6 : Delete all resources
+```
+$kubectl delete -f .
+```
+
