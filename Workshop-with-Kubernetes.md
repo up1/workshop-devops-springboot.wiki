@@ -76,4 +76,18 @@ NAME           TYPE     DATA   AGE
 mysql-secret   Opaque   2      68s
 ```
 
+### 3.3 Create PV and PVC
+```
+$kubectl apply -f persistent-volume.yml
+$kubectl apply -f persistent-volume-claim.yml
+
+$kubectl get pv -n bankapp-namespace
+NAME       CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS   CLAIM                         STORAGECLASS   VOLUMEATTRIBUTESCLASS   REASON   AGE
+mysql-pv   10Gi       RWO            Retain           Bound    bankapp-namespace/mysql-pvc   standard       <unset>                          34s
+
+$kubectl get pvc -n bankapp-namespace
+NAME        STATUS   VOLUME     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+mysql-pvc   Bound    mysql-pv   10Gi       RWO            standard       <unset>                 43s
+```
+
 
