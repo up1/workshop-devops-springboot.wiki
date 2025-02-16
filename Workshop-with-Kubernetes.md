@@ -134,5 +134,41 @@ mysql-svc   ClusterIP   10.102.42.116   <none>        3306/TCP   2m28s
 
 ### 3.5 Create Pod, ReplicaSet, Deployment and service for Bank app 
 ```
+$kubectl apply -f bankapp-deployment.yml
+$kubectl apply -f bankapp-service.yml
+```
+
+Check Pods
+```
+$kubectl get pod -n bankapp-namespace
+kubectl get pod -n bankapp-namespace
+NAME                       READY   STATUS    RESTARTS   AGE
+bankapp-7cc4b9456b-2r5tj   1/1     Running   0          54s
+bankapp-7cc4b9456b-wcnmt   1/1     Running   0          54s
+mysql-5d5fb88574-2xgn2     1/1     Running   0          9m57s
+```
+
+Check ReplicaSet
+```
+$kubectl get rs -n bankapp-namespace
+NAME                 DESIRED   CURRENT   READY   AGE
+bankapp-7cc4b9456b   2         2         2       70s
+mysql-5d5fb88574     1         1         1       10m
+```
+
+Check Deployment
+```
+$kubectl get deployment -n bankapp-namespace
+NAME      READY   UP-TO-DATE   AVAILABLE   AGE
+bankapp   2/2     2            2           80s
+mysql     1/1     1            1           10m
+```
+
+Check service
+```
+$kubectl get service -n bankapp-namespace
+NAME              TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+bankapp-service   LoadBalancer   10.110.174.57   <pending>     8080:30080/TCP   6m43s
+mysql-svc         ClusterIP      10.102.42.116   <none>        3306/TCP         10m
 ```
 
