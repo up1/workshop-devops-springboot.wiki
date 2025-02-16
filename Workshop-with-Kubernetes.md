@@ -125,6 +125,13 @@ NAME    READY   UP-TO-DATE   AVAILABLE   AGE
 mysql   1/1     1            1           119s
 ```
 
+Check service
+```
+$kubectl get service -n bankapp-namespace
+NAME        TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+mysql-svc   ClusterIP   10.102.42.116   <none>        3306/TCP   2m28s
+```
+
 ### 3.5 Create Pod, ReplicaSet, Deployment and service for Bank app 
 ```
 ```
