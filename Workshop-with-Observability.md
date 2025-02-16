@@ -45,9 +45,11 @@ $kubectl get svc -n prometheus
 ``` 
 
 Access to Grafana
+* http://localhost:3000/
 ```
 $kubectl port-forward service/stable-grafana 3000:80 -n prometheus
 ```
+
 
 Get password for user=admin
 ```
