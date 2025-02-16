@@ -11,5 +11,6 @@ Terraform v1.10.5
 ```
 
 ## Step 2 : Create server in digital ocean
+* https://registry.terraform.io/providers/digitalocean/digitalocean/latest/docs
 ```
 ```
