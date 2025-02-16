@@ -5,6 +5,11 @@
 ## Step 1 : Install terraform
 * https://developer.hashicorp.com/terraform/install
 
+```
+$terraform version
+Terraform v1.10.5
+```
+
 ## Step 2 : Create server in digital ocean
 ```
 ```
