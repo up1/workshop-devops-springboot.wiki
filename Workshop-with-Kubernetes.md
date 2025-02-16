@@ -220,9 +220,9 @@ $kubectl apply -f cert-issuer.yml
 
 # Ingress
 $kubectl apply -f bankapp-ingress.yml
-$kubectl get ingress -n bankapp-namespace
-NAME                        CLASS    HOSTS                          ADDRESS   PORTS     AGE
-bankapp-ingress             nginx    bankapp.demo.com                         80, 443   21s
-cm-acme-http-solver-6lc7v   <none>   megaproject.letsdeployit.com             80        18s
+$kubectl get ingress -n bankapp-namespace              
+NAME                        CLASS    HOSTS              ADDRESS   PORTS     AGE
+bankapp-ingress             nginx    bankapp.demo.com             80, 443   8m51s
+cm-acme-http-solver-zssnc   <none>   bankapp.demo.com             80        5s
 ```
 
