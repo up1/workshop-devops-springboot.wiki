@@ -56,11 +56,24 @@ kube-system   storage-provisioner                1/1     Running   0          5m
 ```
 $cd kubernetes
 $kubectl apply -f bankapp-namespace.yml
+
+$kubectl get ns
+NAME                STATUS   AGE
+bankapp-namespace   Active   20s
 ```
 
+### 3.2 Create config map and secret
 ```
 $kubectl apply -f configmap.yml
-$kubectl apply -f secret.yml
+$kubectl apply -f secrets.yml
+
+$kubectl get configmap -n bankapp-namespace 
+NAME               DATA   AGE
+bankapp-config     3      56s
+
+$kubectl get secrets -n bankapp-namespace 
+NAME           TYPE     DATA   AGE
+mysql-secret   Opaque   2      68s
 ```
 
 
