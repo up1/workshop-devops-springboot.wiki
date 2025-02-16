@@ -14,3 +14,11 @@ Terraform v1.10.5
 * https://registry.terraform.io/providers/digitalocean/digitalocean/latest/docs
 ```
 ```
+
+
+Run
+```
+$export TF_VAR_do_token=<token>
+$terraform init
+$terraform apply
+```
