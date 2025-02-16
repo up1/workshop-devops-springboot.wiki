@@ -199,22 +199,30 @@ $helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace in
 ### 4.2 Install app
 ```
 # Basic resources
-kubectl apply -f bankapp-namespace.yml
-kubectl apply -f configmap.yml
-kubectl apply -f secrets.yml
-kubectl apply -f persistent-volume.yml
-kubectl apply -f persistent-volume-claim.yml
+$kubectl apply -f bankapp-namespace.yml
+$kubectl apply -f configmap.yml
+$kubectl apply -f secrets.yml
+$kubectl apply -f persistent-volume.yml
+$kubectl apply -f persistent-volume-claim.yml
 
 # MySQL
-kubectl apply -f mysql-deployment.yml
-kubectl apply -f mysql-service.yml
+$kubectl apply -f mysql-deployment.yml
+$kubectl apply -f mysql-service.yml
 
 # Bankapp
-kubectl apply -f bankapp-deployment.yml
-kubectl apply -f bankapp-service2.yml
+$kubectl apply -f bankapp-deployment.yml
+$kubectl apply -f bankapp-service2.yml
+
+# Install Cert-Manager for SSL/TLS Certificates
+# https://github.com/cert-manager/cert-manager
+$kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.17.1/cert-manager.yaml
+$kubectl apply -f cert-issuer.yml
 
 # Ingress
-kubectl apply -f cert-issuer.yml
-kubectl apply -f bankapp-ingress.yml
+$kubectl apply -f bankapp-ingress.yml
+$kubectl get ingress -n bankapp-namespace
+NAME                        CLASS    HOSTS                          ADDRESS   PORTS     AGE
+bankapp-ingress             nginx    bankapp.demo.com                         80, 443   21s
+cm-acme-http-solver-6lc7v   <none>   megaproject.letsdeployit.com             80        18s
 ```
 
