@@ -1,0 +1,46 @@
+# Workshop with Kubernetes
+* Local K8s with [minikube](https://minikube.sigs.k8s.io/docs/start/)
+* [Kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
+
+## Step 1 : Install and Start minikube cluster
+```
+$minikube version
+minikube version: v1.35.0
+
+$minikube start --driver=docker --alsologtostderr
+
+$minikube status
+minikube
+type: Control Plane
+host: Running
+kubelet: Running
+apiserver: Running
+kubeconfig: Configured
+```
+
+## Step 2 : Install and check kubectl
+```
+$kubectl version --client                    
+Client Version: v1.32.2
+Kustomize Version: v5.5.0
+
+$kubectl cluster-info
+$kubectl config view
+
+$kubectl get nodes
+NAME       STATUS   ROLES           AGE    VERSION
+minikube   Ready    control-plane   5m8s   v1.32.0
+
+$kubectl get pods --all-namespaces
+NAMESPACE     NAME                               READY   STATUS    RESTARTS   AGE
+kube-system   coredns-668d6bf9bc-rgjhj           1/1     Running   0          5m15s
+kube-system   etcd-minikube                      1/1     Running   0          5m21s
+kube-system   kube-apiserver-minikube            1/1     Running   0          5m21s
+kube-system   kube-controller-manager-minikube   1/1     Running   0          5m21s
+kube-system   kube-proxy-8drnd                   1/1     Running   0          5m15s
+kube-system   kube-scheduler-minikube            1/1     Running   0          5m20s
+kube-system   storage-provisioner                1/1     Running   0          5m19s
+```
+
+
+
