@@ -18,6 +18,14 @@ apiserver: Running
 kubeconfig: Configured
 ```
 
+### Start dashboard
+```
+$minikube dashboard
+
+🔌  Enabling dashboard ...
+    ▪ Using image docker.io/kubernetesui/dashboard:v2.7.0
+```
+
 ## Step 2 : Install and check kubectl
 ```
 $kubectl version --client                    
