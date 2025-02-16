@@ -172,3 +172,9 @@ bankapp-service   LoadBalancer   10.110.174.57   <pending>     8080:30080/TCP   
 mysql-svc         ClusterIP      10.102.42.116   <none>        3306/TCP         10m
 ```
 
+Expose URL to access back-app service
+```
+$minikube service bankapp-service -n bankapp-namespace --url
+http://127.0.0.1:59824
+```
+
