@@ -189,10 +189,32 @@ $kubectl delete -f .
 
 ## 4. Working with [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 
-### 4.1  Install Ingress Controller with helm
+### 4.1 Install Ingress Controller with helm
 ```
 $helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
 $helm repo update
 $helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace
+```
+
+### 4.2 Install app
+```
+# Basic resources
+kubectl apply -f bankapp-namespace.yml
+kubectl apply -f configmap.yml
+kubectl apply -f secrets.yml
+kubectl apply -f persistent-volume.yml
+kubectl apply -f persistent-volume-claim.yml
+
+# MySQL
+kubectl apply -f mysql-deployment.yml
+kubectl apply -f mysql-service.yml
+
+# Bankapp
+kubectl apply -f bankapp-deployment.yml
+kubectl apply -f bankapp-service2.yml
+
+# Ingress
+kubectl apply -f cert-issuer.yml
+kubectl apply -f bankapp-ingress.yml
 ```
 
