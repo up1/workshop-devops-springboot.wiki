@@ -187,3 +187,13 @@ http://127.0.0.1:59824
 $kubectl delete -f .
 ```
 
+## 4. Working with [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+
+### 4.1  Install Ingress Controller with helm
+```
+$helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+$helm repo update
+$helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace
+
+```
+
