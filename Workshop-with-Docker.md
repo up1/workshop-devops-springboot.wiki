@@ -13,4 +13,18 @@ $docker compose up -d
 $docker compose ps
 ```
 
+## Step 3 :: Access to Web app
+* http://localhost:8080
+
+List of features
+* Login/Logout
+* Register
+* Deposit
+* Withdraw
+* Transfer
+
+## Step 4 :: Testing
+* Unit testing
+* UI testing
+
 
