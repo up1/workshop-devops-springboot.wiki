@@ -12,6 +12,7 @@ Terraform v1.10.5
 
 ## Step 2 : Create server and deploy application in digital ocean
 * https://registry.terraform.io/providers/digitalocean/digitalocean/latest/docs
+* https://cloud.digitalocean.com/account/security
 
 Run
 ```
