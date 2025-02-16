@@ -18,6 +18,7 @@ Run
 ```
 $export TF_VAR_ssh_key=<token>
 $export TF_VAR_do_token=<token>
+
 $terraform init
 $terraform apply
 ```
