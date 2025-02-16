@@ -10,15 +10,21 @@ $terraform version
 Terraform v1.10.5
 ```
 
-## Step 2 : Create server in digital ocean
+## Step 2 : Create server and deploy application in digital ocean
 * https://registry.terraform.io/providers/digitalocean/digitalocean/latest/docs
-```
-```
-
 
 Run
 ```
+$export TF_VAR_ssh_key=<token>
 $export TF_VAR_do_token=<token>
 $terraform init
 $terraform apply
+```
+
+Access to URL
+* http://<ip>:8080
+
+Destroy server
+```
+$terraform destroy
 ```
