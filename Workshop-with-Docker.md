@@ -2,6 +2,7 @@
 
 ## Step 1 :: Start Database
 ```
+$docker volume prune -f    
 $docker compose up -d db
 $docker compose ps
 ```
