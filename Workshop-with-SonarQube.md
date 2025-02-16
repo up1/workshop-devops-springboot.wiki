@@ -15,4 +15,4 @@ $docker ps
 Access to URL
 * http://[server ip]:9000
   * user=admin
-  * password=password
+  * password=admin
