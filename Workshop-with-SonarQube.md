@@ -19,9 +19,9 @@ Access to URL
 
 ## Step 2 :: Run with Apache Maven
 ```
-$mvnw clean verify sonar:sonar -Dsonar.token=myAuthenticationToken
+$mvnw clean -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken
 
 or
 
-$mvn clean verify sonar:sonar -Dsonar.token=myAuthenticationToken
+$mvn clean -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken
 ```
