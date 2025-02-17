@@ -19,9 +19,10 @@ Access to URL
 
 ## Step 2 :: Run with Apache Maven
 ```
-$mvnw clean -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000
+$mvnw compile
+$mvnw -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000 -Dsonar.projectKey=somkiat -Dsonar.projectName=somkiat -Dsonar.java.binaries=./target
 
 or
 
-$mvn clean -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000
+$mvn -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000 -Dsonar.projectKey=somkiat -Dsonar.projectName=somkiat -Dsonar.java.binaries=./target
 ```
