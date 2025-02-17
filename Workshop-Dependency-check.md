@@ -23,6 +23,7 @@ File `pom.xml`
 
 ### Run
 * [Request API Key](https://nvd.nist.gov/developers/request-an-api-key)
+* [Configuration](https://jeremylong.github.io/DependencyCheck/dependency-check-ant/config-update.html)
 ```
 $mvnw org.owasp:dependency-check-maven:check -DnvdApiKey=<api-key>
 
