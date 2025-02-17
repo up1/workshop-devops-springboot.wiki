@@ -12,7 +12,7 @@ $docker compose ps
 ```
 
 Open app in web browser
-* 
+* http://localhost:8080
 
 Create playwright project
 ```
