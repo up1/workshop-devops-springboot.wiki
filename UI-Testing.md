@@ -4,11 +4,15 @@
 ## 1. UI Testing with Playwright
 * https://playwright.dev/
 
-Start application
+Start application with Docker
 ```
 $docker compose build
 $docker compose up -d banking
+
 $docker compose ps
+NAME                                   IMAGE                 COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+workshop-devops-springboot-banking-1   somkiat/bankapp:1.0   "java -jar /app/targ…"   banking   17 seconds ago   Up 8 seconds              0.0.0.0:8080->8080/tcp
+workshop-devops-springboot-db-1        mysql:9.2.0           "docker-entrypoint.s…"   db        17 seconds ago   Up 17 seconds (healthy)   0.0.0.0:3306->3306/tcp, 33060/tcp
 ```
 
 Open app in web browser
