@@ -41,7 +41,7 @@ or
 $mvn -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000 -Dsonar.projectKey=somkiat -Dsonar.projectName=somkiat -Dsonar.java.binaries=./target
 ```
 
-## Step 3 :: Run with Docker
+## Step 4 :: Run with Docker
 ```
 $docker compose up sonarscanner_banking --abort-on-container-exit
 ```
