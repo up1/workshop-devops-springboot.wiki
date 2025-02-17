@@ -10,6 +10,7 @@ File `pom.xml`
 <plugin>
 	<groupId>org.owasp</groupId>
 	<artifactId>dependency-check-maven</artifactId>
+        <version>12.1.0</version>
 	<executions>
 		<execution>
 			<goals>
@@ -22,5 +23,6 @@ File `pom.xml`
 
 ### Run
 ```
+$mvnw org.owasp:dependency-check-maven:check
 $mvnw install -DskipTests=true
 ```
