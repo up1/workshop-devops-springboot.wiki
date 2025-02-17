@@ -22,5 +22,5 @@ File `pom.xml`
 
 ### Run
 ```
-$./mvnw install -DskipTests=true
+$mvnw install -DskipTests=true
 ```
