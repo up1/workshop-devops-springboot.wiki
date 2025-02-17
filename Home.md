@@ -6,7 +6,8 @@
 5. [Scan code with SonarQube](https://github.com/up1/workshop-devops-springboot/wiki/Workshop-with-SonarQube)
 6. [Workshop Dependency check and Dependency Track](https://github.com/up1/workshop-devops-springboot/wiki/Workshop-Dependency-check-and-Dependency-Track)
 7. [API Testing with Postman](https://github.com/up1/workshop-devops-springboot/wiki/API-Testing-with-Postman)
-6. [CI/CD with Jenkins](https://github.com/up1/workshop-devops-springboot/wiki/Workshop-with-Jenkins)
+7. [UI Testing](https://github.com/up1/workshop-devops-springboot/wiki/UI-Testing)
+9. [CI/CD with Jenkins](https://github.com/up1/workshop-devops-springboot/wiki/Workshop-with-Jenkins)
    * Build
    * Test
    * Deploy
