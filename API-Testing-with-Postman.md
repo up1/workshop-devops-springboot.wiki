@@ -20,4 +20,7 @@ $newman run collection.json -r cli,htmlextra
 
 ## Step 2 :: Run with Docker
 ```
+$docker compose up api_testing --abort-on-container-exit --build
 ```
+
+Test report in folder `./api-testing-report`
