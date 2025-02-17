@@ -17,7 +17,21 @@ Access to URL
   * user=admin
   * password=admin
 
-## Step 2 :: Run with Apache Maven
+## Step 2 :: properties file of SonarQube
+
+File `sonar-project.properties`
+```
+sonar.projectKey=demo-banking
+sonar.projectName=demo-banking
+sonar.projectVersion=1.0
+
+sonar.sources=./src/main/java
+sonar.java.binaries=./target/classes
+sonar.language=java
+sonar.sourceEncoding=UTF-8
+```
+
+## Step 3 :: Run with Apache Maven
 ```
 $mvnw compile
 $mvnw -DskipTests=true sonar:sonar -Dsonar.token=myAuthenticationToken -Dsonar.host.url=http://ipaddr:9000 -Dsonar.projectKey=somkiat -Dsonar.projectName=somkiat -Dsonar.java.binaries=./target
