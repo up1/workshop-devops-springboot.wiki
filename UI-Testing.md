@@ -29,7 +29,11 @@ $docker compose up ui_testing_playwright --abort-on-container-exit --build
 ```
 Test report in folder `./ui-testing-playwright-report`
 
-
+Delete all containers
+```
+$docker compose down
+$docker volume prune -f
+```
 
 ## 2. UI Testing with Robot framework and SeleniumLibrary
 * https://robotframework.org/
