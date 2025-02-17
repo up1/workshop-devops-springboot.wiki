@@ -16,3 +16,12 @@ Access to URL
 * http://[server ip]:9000
   * user=admin
   * password=admin
+
+## Step 2 :: Run with Apache Maven
+```
+$mvnw clean verify sonar:sonar -Dsonar.token=myAuthenticationToken
+
+or
+
+$mvn clean verify sonar:sonar -Dsonar.token=myAuthenticationToken
+```
