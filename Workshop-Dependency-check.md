@@ -22,7 +22,11 @@ File `pom.xml`
 ```
 
 ### Run
+* [Request API Key](https://nvd.nist.gov/developers/request-an-api-key)
 ```
-$mvnw org.owasp:dependency-check-maven:check
-$mvnw install -DskipTests=true
+$mvnw org.owasp:dependency-check-maven:check -DnvdApiKey=<api-key>
+
+or 
+
+$mvnw install -DskipTests=true -DnvdApiKey=<api-key>
 ```
