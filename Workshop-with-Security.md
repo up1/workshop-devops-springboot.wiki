@@ -5,7 +5,7 @@
 
 ## Scan docker image
 * docker scan
-* [Trivy](https://trivy.dev/)
+* [Trivy](https://github.com/aquasecurity/trivy)
 
 ```
 $trivy image <your image>
