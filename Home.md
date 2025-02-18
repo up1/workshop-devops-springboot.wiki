@@ -11,3 +11,4 @@
    * Build
    * Test
    * Deploy
+10. [Workshop with more secure](https://github.com/up1/workshop-devops-springboot/wiki/Workshop-with-Security)
